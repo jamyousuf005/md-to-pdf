@@ -1,0 +1,17 @@
+{
+  "name": "markdowntopdf",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "marked": "^18.0.4",
+    "puppeteer": "^25.0.4"
+  }
+}
